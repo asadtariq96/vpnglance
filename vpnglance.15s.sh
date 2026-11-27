@@ -493,7 +493,8 @@ verdict() {
     leak)    echo "VPN via $source is leaking" ;;
     vpn)     echo "Full VPN via $source$([ $source_guess = 1 ] && echo ', likely'): all traffic is tunneled" ;;
     proxy)   echo "System proxy on (${proxy_src:-PAC $pac_url}): apps that honour it are proxied, the rest go direct" ;;
-    split)   if [ -n "$split_name" ]; then echo "Split tunnel: $split_name carries some traffic, the rest goes direct$note"
+    split)   if [ ${#extra_notes[@]} -gt 0 ]; then echo "Split: ${extra_notes[0]}, the rest goes direct"
+             elif [ -n "$split_name" ]; then echo "Split tunnel: $split_name carries some traffic, the rest goes direct$note"
              elif [ $split_tun = 1 ]; then echo "Split tunnel: a tunnel is up but is not the default route$note"
              elif [ $pac_split = 1 ]; then echo "Split routing: a PAC file sends some sites through a proxy$note"
              else echo "Split routing$note"; fi ;;
