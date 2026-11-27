@@ -55,7 +55,7 @@ Anything else that creates a tunnel still shows up correctly. It is just labelle
 
 ```sh
 brew install --cask swiftbar          # if you don't have SwiftBar yet
-git clone https://github.com/<you>/vpnglance.git
+git clone https://github.com/asadtariq96/vpnglance.git
 cd vpnglance
 ./install.sh
 ```
