@@ -1,0 +1,35 @@
+# vpnglance config: ~/.config/vpnglance/config
+# Plain shell KEY=value lines. Every key is optional; the values below are the defaults.
+
+# Look up your public exit IPs (and their ASN, organisation and country).
+# Set to 0 to make vpnglance fully offline: no third-party requests at all.
+PUBLIC_IP_LOOKUP=1
+
+# Who answers the lookup: ipinfo (default, ipinfo.io, no key needed), ipwhois (ipwho.is),
+# ipify (IP only, no ASN, so ASN-based leak checks are off), or a URL that returns ipinfo-style JSON.
+IP_PROVIDER=ipinfo
+
+# Seconds to reuse exit-IP results. The cache is dropped as soon as the default route,
+# a tunnel or a macOS VPN connection changes.
+CACHE_TTL=60
+
+# Menu bar title: text (icon + word) or icon (icon only).
+TITLE_STYLE=text
+
+# Your home ISP's ASN(s), space-separated. While a full VPN is up, an exit through one of
+# these counts as a leak. Fill it in automatically with: vpnglance --learn-home (VPN off).
+HOME_ASN=""
+
+# Label exits you recognise: "Name=ip,Name=prefix*". Labels show next to the exit IP.
+# Example: KNOWN_EXITS="Home server=203.0.113.10,Home server=2001:db8:1234:*"
+KNOWN_EXITS=""
+
+# PAC URLs that only send some sites through a proxy. A PAC on this list shows as Split
+# instead of Proxy. Comma-separated.
+SPLIT_PAC_URLS=""
+
+# Warn when the system DNS resolver sits outside the tunnel while a full VPN is up.
+DNS_CHECK=1
+
+# Run the scripts in ~/.config/vpnglance/extras.d/*.sh.
+EXTRAS=1
