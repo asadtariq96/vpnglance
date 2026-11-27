@@ -1,0 +1,8 @@
+   route to: default
+destination: default
+       mask: default
+    gateway: 10.8.0.6
+  interface: utun9
+      flags: <UP,GATEWAY,DONE,STATIC,PRCLONING,GLOBAL>
+ recvpipe  sendpipe  ssthresh  rtt,msec    rttvar  hopcount      mtu     expire
+       0         0         0         0         0         0      1500         0

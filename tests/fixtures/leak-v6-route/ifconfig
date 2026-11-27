@@ -1,0 +1,30 @@
+lo0: flags=8049<UP,LOOPBACK,RUNNING,MULTICAST> mtu 16384
+	inet 127.0.0.1 netmask 0xff000000
+	inet6 ::1 prefixlen 128 
+en0: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500
+	options=6460<TSO4,TSO6,CHANNEL_IO>
+	inet6 fe80::1c2:3d4:5e6:7f8%en0 prefixlen 64 scopeid 0x10 
+	inet 192.168.1.20 netmask 0xffffff00 broadcast 192.168.1.255
+	inet6 2001:db8:1234:1::20 prefixlen 64 autoconf secured 
+	nd6 options=201<PERFORMNUD,DAD>
+utun0: flags=8051<UP,POINTOPOINT,RUNNING,MULTICAST> mtu 1500
+	options=6460<TSO4,TSO6,CHANNEL_IO>
+	inet6 fe80::1c2:3d4:5e6:7f8%utun0 prefixlen 64 scopeid 0x10 
+	nd6 options=201<PERFORMNUD,DAD>
+utun1: flags=8051<UP,POINTOPOINT,RUNNING,MULTICAST> mtu 1500
+	options=6460<TSO4,TSO6,CHANNEL_IO>
+	inet6 fe80::1c2:3d4:5e6:7f8%utun1 prefixlen 64 scopeid 0x10 
+	nd6 options=201<PERFORMNUD,DAD>
+utun2: flags=8051<UP,POINTOPOINT,RUNNING,MULTICAST> mtu 1500
+	options=6460<TSO4,TSO6,CHANNEL_IO>
+	inet6 fe80::1c2:3d4:5e6:7f8%utun2 prefixlen 64 scopeid 0x10 
+	nd6 options=201<PERFORMNUD,DAD>
+utun3: flags=8051<UP,POINTOPOINT,RUNNING,MULTICAST> mtu 1500
+	options=6460<TSO4,TSO6,CHANNEL_IO>
+	inet6 fe80::1c2:3d4:5e6:7f8%utun3 prefixlen 64 scopeid 0x10 
+	nd6 options=201<PERFORMNUD,DAD>
+utun7: flags=8051<UP,POINTOPOINT,RUNNING,MULTICAST> mtu 1500
+	options=6460<TSO4,TSO6,CHANNEL_IO>
+	inet6 fe80::1c2:3d4:5e6:7f8%utun7 prefixlen 64 scopeid 0x10 
+	inet 10.70.0.2 --> 10.70.0.2 netmask 0xffffffff
+	nd6 options=201<PERFORMNUD,DAD>

@@ -1,0 +1,6 @@
+/sbin/launchd
+/usr/libexec/logd
+/System/Library/CoreServices/Finder.app/Contents/MacOS/Finder
+/Applications/Safari.app/Contents/MacOS/Safari
+/Applications/Cloudflare WARP.app/Contents/MacOS/Cloudflare WARP
+/Applications/Cloudflare WARP.app/Contents/Resources/CloudflareWARP

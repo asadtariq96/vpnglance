@@ -1,0 +1,19 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install shellcheck
+        run: brew install shellcheck
+      - name: shellcheck
+        run: shellcheck vpnglance.15s.sh install.sh uninstall.sh extras/*.sh tests/run.sh
+      - name: Tests (macOS bash 3.2)
+        run: BASH_BIN=/bin/bash tests/run.sh
+      - name: Demo smoke test
+        run: for s in vpn leak proxy split mesh direct offline; do /bin/bash vpnglance.15s.sh --demo "$s" --report --no-color | head -1; done

@@ -1,0 +1,6 @@
+/sbin/launchd
+/usr/libexec/logd
+/System/Library/CoreServices/Finder.app/Contents/MacOS/Finder
+/Applications/Safari.app/Contents/MacOS/Safari
+/Applications/v2rayN.app/Contents/MacOS/v2rayN
+/Applications/v2rayN.app/Contents/MacOS/bin/xray/xray run -c config.json

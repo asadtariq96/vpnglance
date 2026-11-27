@@ -1,0 +1,5 @@
+/sbin/launchd
+/usr/libexec/logd
+/System/Library/CoreServices/Finder.app/Contents/MacOS/Finder
+/Applications/Safari.app/Contents/MacOS/Safari
+/opt/homebrew/opt/openvpn/sbin/openvpn --config client.ovpn
